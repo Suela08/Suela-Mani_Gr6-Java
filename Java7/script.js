@@ -78,3 +78,15 @@ const meTeMedhenjSe15 = numrat.filter((n) => n > 15);
 console.log("Detyra 6 - Numrat çift:", numratCift, "| Numri i elementeve:", numratCift.length);
 console.log("Detyra 6 - Më të mëdhenj se 15:", meTeMedhenjSe15, "| Numri i elementeve:", meTeMedhenjSe15.length); 
 
+
+
+
+const shpenzimet = [25, 40, 15, 60, 30, 10, 20];
+
+const shumaTotale = shpenzimet.reduce((acc, vlera) => acc + vlera, 0);
+const mesatarjaDitore = shumaTotale / shpenzimet.length;
+const mbiMesataren = shpenzimet.filter((shpenzim) => shpenzim > mesatarjaDitore);
+
+console.log("Detyra 7 - Shuma totale:", shumaTotale + " €"); 
+console.log("Detyra 7 - Mesatarja ditore:", mesatarjaDitore.toFixed(2) + " €");
+console.log("Detyra 7 - Shpenzimet mbi mesataren:", mbiMesataren); 
