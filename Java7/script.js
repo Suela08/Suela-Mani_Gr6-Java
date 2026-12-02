@@ -90,3 +90,15 @@ const mbiMesataren = shpenzimet.filter((shpenzim) => shpenzim > mesatarjaDitore)
 console.log("Detyra 7 - Shuma totale:", shumaTotale + " €"); 
 console.log("Detyra 7 - Mesatarja ditore:", mesatarjaDitore.toFixed(2) + " €");
 console.log("Detyra 7 - Shpenzimet mbi mesataren:", mbiMesataren); 
+
+
+
+const piket = [35, 48, 60, 75, 82, 90, 50];
+
+const piketMbi50 = piket.filter((pike) => pike >= 50);
+const piketMeBonus = piketMbi50.map((pike) => pike + 5);
+const shumaPasBonusit = piketMeBonus.reduce((acc, pike) => acc + pike, 0);
+
+console.log("Detyra 8 - Pikët >= 50:", piketMbi50); 
+console.log("Detyra 8 - Pas +5 pikë bonus:", piketMeBonus); 
+console.log("Detyra 8 - Shuma e pikëve pas bonusit:", shumaPasBonusit);
