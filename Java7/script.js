@@ -60,5 +60,10 @@ console.log("Detyra 4 - Përmban CSS:", kurset.includes("CSS"));
 
 
 
+const cmimet = [20, 45, 100, 150, 80];
 
+const cmimetERritura = cmimet.map((cmimi) => cmimi * 1.1);
+
+console.log("Detyra 5 - Lista origjinale:", cmimet); 
+console.log("Detyra 5 - Lista e rritur me 10%:", cmimetERritura);
 
