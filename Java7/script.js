@@ -43,3 +43,22 @@ console.log("Detyra 3 - Shumëzimi (12 * 4):", llogarit(12, 4, shumezim));
 
 
 
+
+
+const kurset = ["HTML", "CSS", "JavaScript"];
+
+kurset.push("PHP");
+kurset.unshift("Git");
+
+kurset.pop();
+kurset.shift();
+
+console.log("Detyra 4 - Lista përfundimtare:", kurset); 
+console.log("Detyra 4 - Gjatësia:", kurset.length); 
+console.log("Detyra 4 - Përmban CSS:", kurset.includes("CSS")); 
+
+
+
+
+
+
