@@ -67,3 +67,14 @@ const cmimetERritura = cmimet.map((cmimi) => cmimi * 1.1);
 console.log("Detyra 5 - Lista origjinale:", cmimet); 
 console.log("Detyra 5 - Lista e rritur me 10%:", cmimetERritura);
 
+
+
+
+const numrat = [12, 5, 28, 9, 34, 17, 40, 3];
+
+const numratCift = numrat.filter((n) => n % 2 === 0);
+const meTeMedhenjSe15 = numrat.filter((n) => n > 15);
+
+console.log("Detyra 6 - Numrat çift:", numratCift, "| Numri i elementeve:", numratCift.length);
+console.log("Detyra 6 - Më të mëdhenj se 15:", meTeMedhenjSe15, "| Numri i elementeve:", meTeMedhenjSe15.length); 
+
