@@ -102,3 +102,25 @@ const shumaPasBonusit = piketMeBonus.reduce((acc, pike) => acc + pike, 0);
 console.log("Detyra 8 - Pikët >= 50:", piketMbi50); 
 console.log("Detyra 8 - Pas +5 pikë bonus:", piketMeBonus); 
 console.log("Detyra 8 - Shuma e pikëve pas bonusit:", shumaPasBonusit);
+
+
+
+
+const produktet = [
+  { emri: "Laptop", cmimi: 850 },
+  { emri: "Monitor", cmimi: 220 },
+  { emri: "Telefon", cmimi: 450 },
+  { emri: "Tablet", cmimi: 300 },
+  { emri: "Tastierë", cmimi: 50 }
+];
+
+const produktetMbi250 = produktet.filter((p) => p.cmimi > 250);
+const emratEPercjellur = produktetMbi250.map((p) => p.emri);
+const cmimiTotal = produktet.reduce((acc, p) => acc + p.cmimi, 0);
+
+console.log("Detyra 9 - Produktet me çmim > 250 €:", produktetMbi250);
+console.log("Detyra 9 - Emrat e produkteve të përzgjedhura:", emratEPercjellur); 
+console.log("Detyra 9 - Çmimi total i të gjitha produkteve:", cmimiTotal + " €"); 
+
+console.log("Detyra 9 - Secili emër në rresht të veçantë:");
+emratEPercjellur.forEach((emri) => console.log(emri));
