@@ -13,5 +13,16 @@ console.log("Paga për 25 orë (10 €/orë):", paga25Ore + " €"); // 250 €
 
 
 
+const llogaritCmimin = (cmimi, zbritja) => {
+  const shumaZbritjes = cmimi * (zbritja / 100);
+  const cmimiFinal = cmimi - shumaZbritjes;
+  return cmimiFinal;
+};
 
+
+const testi1 = llogaritCmimin(120, 15);
+const testi2 = llogaritCmimin(80, 20);
+
+console.log("Çmimi 120 € me 15% zbritje:", testi1 + " €"); 
+console.log("Çmimi 80 € me 20% zbritje:", testi2 + " €");  
 
