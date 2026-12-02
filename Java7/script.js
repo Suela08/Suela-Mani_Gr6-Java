@@ -124,3 +124,27 @@ console.log("Detyra 9 - Çmimi total i të gjitha produkteve:", cmimiTotal + " �
 
 console.log("Detyra 9 - Secili emër në rresht të veçantë:");
 emratEPercjellur.forEach((emri) => console.log(emri));
+
+
+
+
+const porosite = [
+  { produkti: "Laptop", cmimi: 700, sasia: 2 },
+  { produkti: "Monitor", cmimi: 150, sasia: 3 },
+  { produkti: "Maus", cmimi: 20, sasia: 5 },
+  { produkti: "Tastierë", cmimi: 40, sasia: 4 }
+];
+
+const llogaritTotalin = (cmimi, sasia) => cmimi * sasia;
+
+const vleratPorosive = porosite.map((porosia) => llogaritTotalin(porosia.cmimi, porosia.sasia));
+const porositëMbi300 = vleratPorosive.filter((vlera) => vlera > 300);
+const teArdhuratTotale = vleratPorosive.reduce((acc, vlera) => acc + vlera, 0);
+const shumaPorosiveMbi300 = vleratPorosive
+  .filter((vlera) => vlera > 300)
+  .reduce((acc, vlera) => acc + vlera, 0);
+
+console.log("Detyra 10 - Vlerat e secilës porosi:", vleratPorosive); 
+console.log("Detyra 10 - Vlerat mbi 300 €:", porositëMbi300); 
+console.log("Detyra 10 - Të ardhurat totale:", teArdhuratTotale + " €"); 
+console.log("Detyra 10 - Shuma e porosive mbi 300 €:", shumaPorosiveMbi300 + " €"); 
