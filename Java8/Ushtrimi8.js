@@ -43,3 +43,16 @@ paragrafiRi.setAttribute("id", "pRi");
 paragrafiRi.style.backgroundColor = "lightgreen";
 
 kontenti.appendChild(paragrafiRi);
+
+
+
+const paragrafi = document.getElementById("p01");
+paragrafi.parentNode.removeChild(paragrafi);
+
+
+const lista = document.getElementById("syllLenda");
+lista.removeChild(lista.lastElementChild);
+
+const liRi = document.createElement("li");
+liRi.textContent = "Python";
+lista.appendChild(liRi);
