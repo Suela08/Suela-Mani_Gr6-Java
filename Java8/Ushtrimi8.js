@@ -87,3 +87,15 @@ btnReset.addEventListener("click", function () {
 
 
 
+const elementetELister = document.querySelectorAll(".listTek");
+
+elementetELister.forEach((item) => {
+  item.addEventListener("mouseenter", function () {
+    item.classList.add("theksuar");
+  });
+
+  item.addEventListener("mouseleave", function () {
+    item.classList.remove("theksuar");
+  });
+});
+
