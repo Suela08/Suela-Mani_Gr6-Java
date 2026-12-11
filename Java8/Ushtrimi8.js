@@ -33,3 +33,13 @@ console.log(prindi.id);
 
 prindi.style.border = "2px solid blue";
 lista.setAttribute("title", "Lista e lendeve");
+
+
+const kontenti = document.getElementById("kontenti");
+const paragrafiRi = document.createElement("p");
+
+paragrafiRi.textContent = "Ky paragraf u krijua me JavaScript";
+paragrafiRi.setAttribute("id", "pRi");
+paragrafiRi.style.backgroundColor = "lightgreen";
+
+kontenti.appendChild(paragrafiRi);
