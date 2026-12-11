@@ -23,3 +23,13 @@ const teGjitha = document.querySelectorAll(".listTek");
 teGjitha.forEach((element) => {
   element.style.fontWeight = "bold";
 });
+
+
+
+const lista = document.getElementById("syllLenda");
+const prindi = lista.parentNode;
+
+console.log(prindi.id); 
+
+prindi.style.border = "2px solid blue";
+lista.setAttribute("title", "Lista e lendeve");
