@@ -99,3 +99,25 @@ elementetELister.forEach((item) => {
   });
 });
 
+
+
+const inputTitulli = document.getElementById("titulliRi");
+const titulli = document.getElementById("titulli");
+const mbetur = document.getElementById("mbetur");
+
+const maxKaraktere = 20;
+const titulliFillestar = titulli.textContent;
+
+inputTitulli.addEventListener("input", function () {
+  const vlera = inputTitulli.value;
+
+  
+  titulli.textContent = vlera.trim() === "" ? titulliFillestar : vlera;
+
+ 
+  const x = maxKaraktere - vlera.length;
+  mbetur.textContent = `Mbeten ${x} karaktere`;
+  mbetur.style.color = x < 5 ? "red" : "";
+});
+
+
