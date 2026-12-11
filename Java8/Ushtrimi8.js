@@ -56,3 +56,34 @@ lista.removeChild(lista.lastElementChild);
 const liRi = document.createElement("li");
 liRi.textContent = "Python";
 lista.appendChild(liRi);
+
+
+
+const kontenti = document.getElementById("kontenti");
+const btnKuq = document.getElementById("btnKuq");
+const btnBlu = document.getElementById("btnBlu");
+const btnGjelber = document.getElementById("btnGjelber");
+const btnReset = document.getElementById("btnReset");
+
+function ngjyros(ngjyra) {
+  kontenti.style.backgroundColor = ngjyra;
+}
+
+btnKuq.addEventListener("click", function () {
+  ngjyros("lightcoral");
+});
+
+btnBlu.addEventListener("click", function () {
+  ngjyros("lightblue");
+});
+
+btnGjelber.addEventListener("click", function () {
+  ngjyros("lightgreen");
+});
+
+btnReset.addEventListener("click", function () {
+  ngjyros("");
+});
+
+
+
